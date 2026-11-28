@@ -17,8 +17,9 @@ print("1. Цельсій -> Фаренгейт")
 print("2. Фаренгейт -> Цельсій")
 print("3. Цельсій -> Кельвін")
 print("4. Кельвін -> Цельсій")
+print("5. Вийти") # upd
 
-choice = input("\nВиберіть операцію (1-4): ")
+choice = input("\nВиберіть операцію (1-5): ")
 
 try:
     temp = float(input("Введіть температуру: "))
@@ -35,6 +36,10 @@ try:
     elif choice == '4':
         result = kelvin_to_celsius(temp)
         print(f"{temp}K = {result:.2f}°C")
+    # upd
+    elif choice == 5:
+        print("Goodbye!!")
+        exit()
     else:
         print("Невірний вибір!")
 
